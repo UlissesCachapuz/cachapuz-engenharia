@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cachapuz Engenharia de Software | Sistemas Sob Medida e Arquitetura</title>
+  <meta name="description" content="Engenharia de software sob medida para operações que exigem escala, segurança e confiabilidade. Sistemas web, APIs e integrações críticas." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVEGAÇÃO -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-content">
+      <a href="#" class="logo" aria-label="Cachapuz Engenharia de Software">
+        <span class="logo-mark">C</span>
+        <div class="logo-text">
+          <strong>CACHAPUZ</strong>
+          <span>Engenharia de Software</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#servicos">Serviços</a>
+        <a href="#diferenciais">Diferenciais</a>
+        <a href="#processo">Processo</a>
+        <a href="#contato" class="btn btn-primary btn-sm">Solicitar diagnóstico</a>
+      </nav>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <span class="badge">Arquitetura • Sistemas • Integrações</span>
+        <h1>Engenharia de software sob medida para operações que exigem escala e confiabilidade.</h1>
+        <p class="hero-subtitle">
+          Projetamos e desenvolvemos sistemas web completos, APIs de alta disponibilidade e integrações críticas com arquitetura limpa, segurança de ponta a ponta e foco em resultado operacional.
+        </p>
+        <div class="hero-actions">
+          <a href="#contato" class="btn btn-primary">Agendar conversa técnica</a>
+          <a href="#servicos" class="btn btn-outline-light">Explorar serviços</a>
+        </div>
+        <div class="hero-trust">
+          <div><strong>100%</strong><span>Código autoral e documentado</span></div>
+          <div><strong>99.9%</strong><span>Foco em disponibilidade</span></div>
+          <div><strong>End-to-End</strong><span>Da arquitetura ao deploy</span></div>
+        </div>
+      </div>
+
+      <!-- Painel ilustrativo técnico -->
+      <div class="hero-visual" aria-hidden="true">
+        <div class="arch-card">
+          <div class="arch-header">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="arch-title">cachapuz-core-architecture</span>
+          </div>
+          <div class="arch-body">
+            <div class="arch-layer">
+              <span class="layer-tag">CAMADA DE APRESENTAÇÃO</span>
+              <p>Interfaces Web Responsivas & Portais Corporativos</p>
+            </div>
+            <div class="arch-connector">⇅ API Gateway • Autenticação & Rate Limit</div>
+            <div class="arch-layer highlight">
+              <span class="layer-tag">NÚCLEO DE NEGÓCIO</span>
+              <p>Regras Críticas, Microsserviços & Processamento Assíncrono</p>
+            </div>
+            <div class="arch-connector">⇅ Integrações Seguras & Observabilidade</div>
+            <div class="arch-layer">
+              <span class="layer-tag">DADOS & INFRAESTRUTURA</span>
+              <p>Banco Relacional, Cache Distribuído & Cloud Escalável</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVIÇOS -->
+  <section class="section" id="servicos">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Especialidades</span>
+        <h2>Soluções técnicas construídas para durar</h2>
+        <p>Clique em qualquer serviço para visualizar entregáveis, escopo técnico e solicitar uma proposta.</p>
+      </div>
+
+      <div class="services-grid">
+        <!-- Serviço 1 -->
+        <article class="service-card" data-service="sistemas">
+          <div class="service-icon">⌘</div>
+          <h3>Sistemas Web Sob Medida</h3>
+          <p>Plataformas corporativas, painéis administrativos e aplicações SaaS desenvolvidas exatamente para o fluxo da sua operação.</p>
+          <button class="card-link" type="button">Ver detalhes técnicos →</button>
+        </article>
+
+        <!-- Serviço 2 -->
+        <article class="service-card" data-service="apis">
+          <div class="service-icon">⇄</div>
+          <h3>Arquitetura & Integração de APIs</h3>
+          <p>Conexão segura e resiliente entre ERPs, CRMs, gateways financeiros e sistemas internos com rastreabilidade completa.</p>
+          <button class="card-link" type="button">Ver detalhes técnicos →</button>
+        </article>
+
+        <!-- Serviço 3 -->
+        <article class="service-card" data-service="modernizacao">
+          <div class="service-icon">⚡</div>
+          <h3>Modernização de Sistemas Legados</h3>
+          <p>Evolução gradual e segura de sistemas antigos ou lentos para arquiteturas modernas sem interromper a operação da empresa.</p>
+          <button class="card-link" type="button">Ver detalhes técnicos →</button>
+        </article>
+
+        <!-- Serviço 4 -->
+        <article class="service-card" data-service="seguranca">
+          <div class="service-icon">🛡</div>
+          <h3>Segurança, Autenticação & Performance</h3>
+          <p>Controle granular de permissões, proteção de dados sensíveis, auditoria e otimização de consultas e infraestrutura.</p>
+          <button class="card-link" type="button">Ver detalhes técnicos →</button>
+        </article>
+
+        <!-- Serviço 5 -->
+        <article class="service-card" data-service="automacao">
+          <div class="service-icon">⚙</div>
+          <h3>Automação de Processos Críticos</h3>
+          <p>Substituição de planilhas e rotinas manuais por fluxos automatizados, confiáveis e auditáveis em tempo real.</p>
+          <button class="card-link" type="button">Ver detalhes técnicos →</button>
+        </article>
+
+        <!-- Serviço 6 -->
+        <article class="service-card" data-service="consultoria">
+          <div class="service-icon">◈</div>
+          <h3>Consultoria & Evolução Contínua</h3>
+          <p>Diagnóstico arquitetural, revisão de código, definição de padrões técnicos e acompanhamento dedicado do produto.</p>
+          <button class="card-link" type="button">Ver detalhes técnicos →</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- DIFERENCIAIS -->
+  <section class="section section-alt" id="diferenciais">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Por que a Cachapuz</span>
+        <h2>Rigor de engenharia com visão de negócio</h2>
+        <p>Evitamos complexidade desnecessária e escolhemos sempre a arquitetura mais adequada ao momento da sua empresa.</p>
+      </div>
+
+      <div class="pillars-grid">
+        <div class="pillar-card">
+          <span class="pillar-num">01</span>
+          <h3>Independência Tecnológica</h3>
+          <p>Não forçamos ferramentas da moda. Selecionamos tecnologias consolidadas, seguras e fáceis de manter no longo prazo.</p>
+        </div>
+        <div class="pillar-card">
+          <span class="pillar-num">02</span>
+          <h3>Transparência Total</h3>
+          <p>Entregas quinzenais demonstráveis, documentação clara e propriedade integral do código-fonte para sua empresa.</p>
+        </div>
+        <div class="pillar-card">
+          <span class="pillar-num">03</span>
+          <h3>Segurança desde o Desenho</h3>
+          <p>Boas práticas de autenticação, validação de dados, controle de acesso e resiliência aplicadas desde a primeira linha.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESSO -->
+  <section class="section" id="processo">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Método de Trabalho</span>
+        <h2>Como conduzimos cada projeto</h2>
+      </div>
+
+      <div class="process-grid">
+        <div class="step-card">
+          <div class="step-badge">Etapa 1</div>
+          <h3>Diagnóstico & Escopo</h3>
+          <p>Mapeamento dos gargalos operacionais, regras de negócio e requisitos técnicos antes de escrever código.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-badge">Etapa 2</div>
+          <h3>Arquitetura & Protótipo</h3>
+          <p>Definição da modelagem de dados, integrações e fluxos de interface para validação rápida com stakeholders.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-badge">Etapa 3</div>
+          <h3>Desenvolvimento Iterativo</h3>
+          <p>Construção em ciclos curtos com testes automatizados, ambientes de homologação e acompanhamento contínuo.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-badge">Etapa 4</div>
+          <h3>Deploy & Monitoramento</h3>
+          <p>Publicação segura em produção, documentação técnica completa e suporte na estabilização e evolução.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section class="section section-dark" id="contato">
+    <div class="container contact-grid">
+      <div class="contact-info">
+        <span class="badge">Próximo Passo</span>
+        <h2>Vamos conversar sobre o seu projeto</h2>
+        <p>Descreva brevemente o desafio ou sistema que você precisa construir ou evoluir. Retornamos com uma análise inicial e proposta de conversa.</p>
+
+        <ul class="contact-list">
+          <li><strong>Atendimento direto:</strong> Sem intermediários comerciais — conversa direta com engenharia.</li>
+          <li><strong>Confidencialidade:</strong> Total sigilo sobre regras de negócio e dados compartilhados.</li>
+          <li><strong>Prazo de resposta:</strong> Retorno em até 1 dia útil.</li>
+        </ul>
+      </div>
+
+      <form class="contact-form" id="contactForm" novalidate>
+        <input type="hidden" name="access_key" value="502a7c26-2988-4dbb-a944-ecfa41466d7f" />
+        <input type="hidden" name="subject" value="Novo diagnóstico - Cachapuz Engenharia de Software" />
+        <div class="form-group">
+          <label for="nome">Seu nome *</label>
+          <input type="text" id="nome" name="nome" placeholder="Ex: Carlos Andrade" required />
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="email">E-mail corporativo *</label>
+            <input type="email" id="email" name="email" placeholder="voce@empresa.com.br" required />
+          </div>
+          <div class="form-group">
+            <label for="empresa">Empresa</label>
+            <input type="text" id="empresa" name="empresa" placeholder="Nome da empresa" />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="servicoSelect">Serviço de interesse</label>
+          <select id="servicoSelect" name="servico">
+            <option value="Sistemas Web Sob Medida">Sistemas Web Sob Medida</option>
+            <option value="Arquitetura & Integração de APIs">Arquitetura & Integração de APIs</option>
+            <option value="Modernização de Sistemas Legados">Modernização de Sistemas Legados</option>
+            <option value="Segurança, Autenticação & Performance">Segurança, Autenticação & Performance</option>
+            <option value="Automação de Processos Críticos">Automação de Processos Críticos</option>
+            <option value="Consultoria & Evolução Contínua">Consultoria & Evolução Contínua</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="mensagem">Contexto do projeto *</label>
+          <textarea id="mensagem" name="mensagem" rows="4" placeholder="Conte um pouco sobre o objetivo, prazos ou desafios atuais..." required></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-full">Enviar solicitação de diagnóstico</button>
+        <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- RODAPÉ -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <strong>CACHAPUZ</strong> — Engenharia de Software
+        <p>Sistemas sob medida, arquitetura e integrações críticas.</p>
+      </div>
+      <div class="footer-copy">
+        © <span id="currentYear"></span> Cachapuz Engenharia de Software. Todos os direitos reservados.
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL DE DETALHES DO SERVIÇO -->
+  <div class="modal-backdrop" id="serviceModal" aria-hidden="true">
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="Fechar janela">×</button>
+      <span class="section-tag" id="modalTag">Especialidade</span>
+      <h3 id="modalTitle">Título do Serviço</h3>
+      <p class="modal-desc" id="modalDesc">Descrição completa do serviço.</p>
+
+      <div class="modal-section">
+        <h4>Principais Entregáveis</h4>
+        <ul id="modalDeliverables"></ul>
+      </div>
+
+      <div class="modal-meta">
+        <span><strong>Formato:</strong> <span id="modalFormat">Projeto fechado ou alocação</span></span>
+        <span><strong>Prazo típico:</strong> <span id="modalTimeline">4 a 10 semanas</span></span>
+      </div>
+
+      <div class="modal-actions">
+        <button type="button" class="btn btn-primary btn-full" id="modalCtaBtn">
+          Solicitar orçamento para este serviço
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
